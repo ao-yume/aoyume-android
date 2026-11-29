@@ -1,42 +1,42 @@
 {
   "app": "me.aoyu.androidapp",
   "name": "AoYume",
-  "version": "1.0.145+4154",
-  "versionName": "1.0.145",
-  "versionCode": 4154,
-  "tag": "v1.0.145+4154",
-  "publishedAt": "2026-11-24T11:48:21Z",
+  "version": "1.0.146+4156",
+  "versionName": "1.0.146",
+  "versionCode": 4156,
+  "tag": "v1.0.146+4156",
+  "publishedAt": "2026-11-29T16:14:33Z",
   "minSdk": 26,
   "certSha256": "d67c68439ff11e8571fd30edf14a6240d0948f826e3af9304c7e82102e2e3bc5",
-  "releaseUrl": "https://github.com/ao-yume/aoyume-android/releases/tag/v1.0.145+4154",
+  "releaseUrl": "https://github.com/ao-yume/aoyume-android/releases/tag/v1.0.146+4156",
   "assets": {
     "arm64-v8a": {
-      "file": "AoYume-1.0.145+4154-arm64-v8a.apk",
+      "file": "AoYume-1.0.146+4156-arm64-v8a.apk",
       "stableUrl": "https://github.com/ao-yume/aoyume-android/releases/latest/download/AoYume-arm64-v8a.apk",
-      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.145+4154/AoYume-1.0.145+4154-arm64-v8a.apk",
+      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.146+4156/AoYume-1.0.146+4156-arm64-v8a.apk",
       "size": 46486085,
-      "sha256": "42fbaff930106b0d60996ad87ca3263f3863a2ff4306877656ba3c4e934a9f6e"
+      "sha256": "c9e2448d98b517e64d04bfafae8b389008897ec4b90c30d98dc571f28bb8a8e6"
     },
     "armeabi-v7a": {
-      "file": "AoYume-1.0.145+4154-armeabi-v7a.apk",
+      "file": "AoYume-1.0.146+4156-armeabi-v7a.apk",
       "stableUrl": "https://github.com/ao-yume/aoyume-android/releases/latest/download/AoYume-armeabi-v7a.apk",
-      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.145+4154/AoYume-1.0.145+4154-armeabi-v7a.apk",
+      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.146+4156/AoYume-1.0.146+4156-armeabi-v7a.apk",
       "size": 43765797,
-      "sha256": "9d69a2d8debfadea6f7f67f4e1c350dfc20a11ad7f25b7c2c8389e3f82ec011b"
+      "sha256": "6aa1b09180e56e6251ea31b86f4e219d6cf9aad9deaaf8741fde48bf2cc0db99"
     },
     "x86_64": {
-      "file": "AoYume-1.0.145+4154-x86_64.apk",
+      "file": "AoYume-1.0.146+4156-x86_64.apk",
       "stableUrl": "https://github.com/ao-yume/aoyume-android/releases/latest/download/AoYume-x86_64.apk",
-      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.145+4154/AoYume-1.0.145+4154-x86_64.apk",
+      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.146+4156/AoYume-1.0.146+4156-x86_64.apk",
       "size": 51521971,
-      "sha256": "7a7ef3ef9448dd5eb67c60e032b6aa6c0f8e1830acb202b7c56b1c45565cb3f4"
+      "sha256": "0dbe4692e3e7f10767bbd0629c9e8a93bd3630be02a15554270b1d3523e1d3b0"
     },
     "universal": {
-      "file": "AoYume-1.0.145+4154-universal.apk",
+      "file": "AoYume-1.0.146+4156-universal.apk",
       "stableUrl": "https://github.com/ao-yume/aoyume-android/releases/latest/download/AoYume-universal.apk",
-      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.145+4154/AoYume-1.0.145+4154-universal.apk",
+      "immutableUrl": "https://github.com/ao-yume/aoyume-android/releases/download/v1.0.146+4156/AoYume-1.0.146+4156-universal.apk",
       "size": 122072409,
-      "sha256": "5946a99b9ba78e5b96471da0579e69b7e3bbc17db8ef5eee3c8c462c8f9ef04a"
+      "sha256": "c69c38a6e6407f62c22d871dc4b9ced92664178a8d289ac839df54be18e3fdd9"
     }
   }
 }
